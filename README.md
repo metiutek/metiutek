@@ -1,14 +1,16 @@
 <div align="center">
 
-# Mattia (metiu) — open-source, local-first AI tools
+# Mattia Cibin (Metiu) — open-source, local-first AI tools
 
-**Independent developer · Italy**
+**Independent developer from Italy · [metiu.xyz](https://metiu.xyz)**
 
-Hi 👋 I build open-source AI tools that run on your own machine — no cloud, no API keys, no subscription.
+Hi 👋 I'm Mattia Cibin, known online as Metiu. I build open-source AI tools that run on your own machine — no cloud, no API keys, no subscription.
 
 [![Website](https://img.shields.io/badge/metiu.xyz-Website-111111?style=flat-square)](https://metiu.xyz)
 [![GitHub followers](https://img.shields.io/github/followers/metiutek?style=flat-square&label=Follow&color=black)](https://github.com/metiutek?tab=followers)
-[![YouTube](https://img.shields.io/badge/MetiuTek-YouTube-red?style=flat-square&logo=youtube)](https://youtube.com/@metiu-tek)
+[![YouTube](https://img.shields.io/badge/MetiuTek-YouTube-red?style=flat-square&logo=youtube)](https://www.youtube.com/@metiutek)
+[![LinkedIn](https://img.shields.io/badge/Mattia_Cibin-LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/mattia-cibin-17685b439/)
+[![X](https://img.shields.io/badge/@metiu__x-X-111111?style=flat-square)](https://x.com/metiu_x)
 [![Email](https://img.shields.io/badge/hello@metiu.xyz-Email-0A66C2?style=flat-square&logo=maildotru&logoColor=white)](mailto:hello@metiu.xyz)
 
 **[metiu.xyz](https://metiu.xyz)** — projects, contact form, and a place to pitch me an idea.
@@ -20,6 +22,8 @@ Hi 👋 I build open-source AI tools that run on your own machine — no cloud, 
 ## What I build
 
 ### [Vortelio](https://github.com/metiutek/Vortelio) — run every AI model on your own PC
+
+[Project page](https://metiu.xyz/projects/vortelio/)
 
 The open-source alternative to Ollama + ComfyUI + Whisper UI + CrewAI cloud, in one binary.
 
@@ -35,6 +39,8 @@ Chat with an LLM, generate images, transcribe audio, synthesise speech, make vid
 
 ### [TubeAssistant](https://github.com/metiutek/tube-assistant) — a YouTube channel that runs itself
 
+[Project page](https://metiu.xyz/projects/tube-assistant/)
+
 An AI agent that does the whole job: picks the topic, writes the script, records the voice, edits the video, designs the thumbnail, uploads it. Every day, on its own. You control it from Telegram.
 
 - 15 AI providers supported (OpenRouter, OpenAI, Gemini, Groq, DeepSeek, local Ollama…)
@@ -46,6 +52,8 @@ An AI agent that does the whole job: picks the topic, writes the script, records
 ---
 
 ### [vedit](https://github.com/metiutek/editorvideo-ai) — tell an AI to edit your video
+
+[Project page](https://metiu.xyz/projects/vedit/)
 
 A normal video editor — timeline, clips, cuts, transitions — except an AI can drive it for you. You describe the edit in plain words and watch the clips move, then take the mouse and fix anything you want.
 
@@ -61,10 +69,10 @@ A normal video editor — timeline, clips, cuts, transitions — except an AI ca
 
 | Project | What it does |
 |---|---|
-| [vortelio-python](https://github.com/metiutek/vortelio-python) | The Python SDK for Vortelio — chat, images, speech, video and 3D on your own machine, one line each. Zero dependencies, OpenAI/Ollama compatible. |
+| [pedit](https://github.com/metiutek/editorimage-ai) | The same idea as vedit, for images: a layered photo editor you drive with words. Masks, generative fill, background removal, 62 MCP tools. |
+| [medit](https://github.com/metiutek/editormusic-ai) | An AI music editor (DAW) and MCP server: an agent writes chords, beats and melodies, then mixes and masters. |
 | [rvm-web](https://github.com/metiutek/rvm-web) | Cut the background out of a video without a green screen, on your own PC. Real alpha transparency, plus AI upscaling and image/video editing. |
 | [lithophane-studio](https://github.com/metiutek/lithophane-studio) | Turn a photo into a 3D print that glows in backlight. Browser-only, nothing uploaded, exports print-ready STL/OBJ. |
-| [acf-agent-format](https://github.com/metiutek/acf-agent-format) | A compact replacement for JSON in an LLM's context window. Same data, 46 % fewer tokens, lossless roundtrip. |
 | [llm-tier-router](https://github.com/metiutek/llm-tier-router) | A ~1 ms classifier that sends easy prompts to the cheap model and hard ones to the expensive one. 97.6 % accuracy, 12k-example dataset included. |
 
 ---
@@ -116,10 +124,10 @@ I read everything. I am one person, so a reply may take a few days.
 
 <div align="center">
 
-[Website](https://metiu.xyz) · [Email](mailto:hello@metiu.xyz) · [GitHub](https://github.com/metiutek) · [YouTube @MetiuTek](https://youtube.com/@metiu-tek)
+[Website](https://metiu.xyz) · [Email](mailto:hello@metiu.xyz) · [GitHub](https://github.com/metiutek) · [YouTube @MetiuTek](https://www.youtube.com/@metiutek) · [LinkedIn](https://www.linkedin.com/in/mattia-cibin-17685b439/) · [X](https://x.com/metiu_x)
 
 </div>
 
 ---
 
-made by https://metiu.xyz/
+Created by [Mattia Cibin (Metiu)](https://metiu.xyz/) — independent developer from Italy.
