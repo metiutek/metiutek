@@ -1,10 +1,10 @@
 <div align="center">
 
-# Mattia Cibin (Metiu) — open-source, local-first AI tools
+# Mattia Cibin (Metiu) — developer & maker
 
-**Independent developer from Italy · [metiu.xyz](https://metiu.xyz)**
+**Developer & maker · [metiu.xyz](https://metiu.xyz)**
 
-Hi 👋 I'm Mattia Cibin, known online as Metiu. I build open-source AI tools that run on your own machine — no cloud, no API keys, no subscription.
+Hi 👋 I'm Mattia Cibin, known online as Metiu. I invent things and build them from scratch. A lot of them are open-source AI tools that run on your own machine — no cloud, no API keys, no subscription.
 
 [![Website](https://img.shields.io/badge/metiu.xyz-Website-111111?style=flat-square)](https://metiu.xyz)
 [![GitHub followers](https://img.shields.io/github/followers/metiutek?style=flat-square&label=Follow&color=black)](https://github.com/metiutek?tab=followers)
