@@ -9,7 +9,7 @@ Hi 👋 I'm Mattia Cibin, known online as Metiu. I invent things and build them 
 [![Website](https://img.shields.io/badge/metiu.xyz-Website-111111?style=flat-square)](https://metiu.xyz)
 [![GitHub followers](https://img.shields.io/github/followers/metiutek?style=flat-square&label=Follow&color=black)](https://github.com/metiutek?tab=followers)
 [![YouTube](https://img.shields.io/badge/MetiuTek-YouTube-red?style=flat-square&logo=youtube)](https://www.youtube.com/@metiutek)
-[![LinkedIn](https://img.shields.io/badge/Mattia_Cibin-LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/mattia-cibin-17685b439/)
+[![LinkedIn](https://img.shields.io/badge/Mattia_Cibin-LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/mattia-cibin/)
 [![X](https://img.shields.io/badge/@metiu__x-X-111111?style=flat-square)](https://x.com/metiu_x)
 [![Email](https://img.shields.io/badge/hello@metiu.xyz-Email-0A66C2?style=flat-square&logo=maildotru&logoColor=white)](mailto:hello@metiu.xyz)
 
@@ -124,7 +124,7 @@ I read everything. I am one person, so a reply may take a few days.
 
 <div align="center">
 
-[Website](https://metiu.xyz) · [Email](mailto:hello@metiu.xyz) · [GitHub](https://github.com/metiutek) · [YouTube @MetiuTek](https://www.youtube.com/@metiutek) · [LinkedIn](https://www.linkedin.com/in/mattia-cibin-17685b439/) · [X](https://x.com/metiu_x)
+[Website](https://metiu.xyz) · [Email](mailto:hello@metiu.xyz) · [GitHub](https://github.com/metiutek) · [YouTube @MetiuTek](https://www.youtube.com/@metiutek) · [LinkedIn](https://www.linkedin.com/in/mattia-cibin/) · [X](https://x.com/metiu_x)
 
 </div>
 
